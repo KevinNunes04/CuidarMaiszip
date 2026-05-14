@@ -1,0 +1,38 @@
+export const historicoSaudeInicial = {
+  pressao: [
+    { id: 'p1', data: '2026-05-06', sistolica: 120, diastolica: 78, observacao: 'Manhã tranquila' },
+    { id: 'p2', data: '2026-05-07', sistolica: 128, diastolica: 82, observacao: 'Após caminhada leve' },
+    { id: 'p3', data: '2026-05-08', sistolica: 118, diastolica: 76, observacao: '' },
+    { id: 'p4', data: '2026-05-09', sistolica: 122, diastolica: 79, observacao: '' },
+    { id: 'p5', data: '2026-05-10', sistolica: 115, diastolica: 74, observacao: 'Antes do almoço' },
+    { id: 'p6', data: '2026-05-11', sistolica: 121, diastolica: 78, observacao: '' },
+    { id: 'p7', data: '2026-05-12', sistolica: 116, diastolica: 77, observacao: 'Registro normal' },
+  ],
+  glicemia: [
+    { id: 'g1', data: '2026-05-06', valor: 96, observacao: 'Em jejum' },
+    { id: 'g2', data: '2026-05-07', valor: 104, observacao: 'Após café' },
+    { id: 'g3', data: '2026-05-08', valor: 99, observacao: '' },
+    { id: 'g4', data: '2026-05-09', valor: 101, observacao: '' },
+    { id: 'g5', data: '2026-05-10', valor: 94, observacao: 'Em jejum' },
+    { id: 'g6', data: '2026-05-11', valor: 97, observacao: '' },
+    { id: 'g7', data: '2026-05-12', valor: 98, observacao: 'Estável' },
+  ],
+  peso: [
+    { id: 'w1', data: '2026-05-06', valor: 70.1, observacao: '' },
+    { id: 'w2', data: '2026-05-07', valor: 70.0, observacao: '' },
+    { id: 'w3', data: '2026-05-08', valor: 69.8, observacao: '' },
+    { id: 'w4', data: '2026-05-09', valor: 69.7, observacao: '' },
+    { id: 'w5', data: '2026-05-10', valor: 69.6, observacao: '' },
+    { id: 'w6', data: '2026-05-11', valor: 69.7, observacao: '' },
+    { id: 'w7', data: '2026-05-12', valor: 69.6, observacao: '' },
+  ],
+  batimentos: [
+    { id: 'b1', data: '2026-05-06', valor: 76, observacao: '' },
+    { id: 'b2', data: '2026-05-07', valor: 80, observacao: '' },
+    { id: 'b3', data: '2026-05-08', valor: 74, observacao: '' },
+    { id: 'b4', data: '2026-05-09', valor: 78, observacao: '' },
+    { id: 'b5', data: '2026-05-10', valor: 73, observacao: '' },
+    { id: 'b6', data: '2026-05-11', valor: 75, observacao: '' },
+    { id: 'b7', data: '2026-05-12', valor: 76, observacao: '' },
+  ],
+}
